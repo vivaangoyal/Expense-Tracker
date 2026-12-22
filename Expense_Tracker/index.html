@@ -3,9 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <title>Expense Tracker</title>
+    
 </head>
 <body>
-    
+    <h1>Expense Tracker</h1>
+    <button id = "add-exp-btn" type="button">Add Expense</button>
+    <button id = "edit-exp-btn" type="button">Edit Expense</button>
+    <button id = "del-exp-btn" type="button">Delete Expense</button>
+<div class ="expense-form hidden">
+    <h2>Save an Expense</h2>
+        <p id="error-msg"></p>
+    <div>
+            <label for="exp-date">Date</label>
+            <input id="exp-date" type="date" required>
+        </div>
+    <div>
+        <label for="exp-amt">Amount</label>
+        <input id="exp-amt" type="number" required>
+    </div>
+    <div>
+        <label for="exp-category">Category</label>
+        <select id="exp-category">
+            <option value=""disabled selected>Choose Expense</option>
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Bills">Bills</option>
+            <option value="Fun">Fun</option>
+            <option value="Other">Other</option>
+        </select>
+    </div>
+    <div>
+        <button id="cancel-exp-btn" type="button">Cancel</button>
+        <button id="save-exp-btn" type="button">Save</button>
+    </div>
+</div>
+<div class="totals">
+    <p>Day total: <span id="day-total">0.00</span></p>
+    <p>Month total: <span id="month-total">0.00</span></p>
+</div>
+<ul id="expense-list"></ul>
+<script src="script.js"></script>
 </body>
 </html>
